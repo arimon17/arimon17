@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Header Dinamis Minimalis Monokrom -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=120&section=header&text=Yosua%20Arimon&fontSize=42&fontColor=ffffff&fontAlignY=50&desc=Software%20%26%20AI%20Systems%20Builder%20%7C%20arimon17&descAlignY=78&descSize=15&descColor=8b949e" width="100%" />
+<!-- Animasi Terminal Typing SVG -->
+<a href="https://yosua-arimon-portfolio.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&multiline=true&width=650&height=90&lines=Yosua+Arimon+%2F%2F+arimon17;Software+%26+AI+Systems+Builder" alt="Typing SVG" />
+</a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yosua--arimon--portfolio.vercel.app-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://yosua-arimon-portfolio.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-arimon17-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arimon17)
@@ -52,9 +54,12 @@ Instead of relying purely on manual boilerplate coding, my daily development env
 
 ---
 
-### GitHub Telemetry
+### Contribution Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=arimon17&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=58a6ff&border_color=30363d&hide_border=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arimon17&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=8b949e&border_color=30363d&hide_border=false" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arimon17/arimon17/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arimon17/arimon17/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/arimon17/arimon17/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
