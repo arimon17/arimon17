@@ -21,25 +21,24 @@ I prioritize terminal-first, AI-assisted engineering workflows over bloated setu
 
 ---
 
-### Deployed & Active Systems
+### Selected Projects
 
-| System | What It Does | Core Stack | Status |
+| Project | What It Does | Core Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **[TradeLens](https://github.com/arimon17/tradeLens)** | Personal finance & trade risk calculator with AI discipline coaching and privacy-first balance toggles. | Next.js, TypeScript, Tailwind CSS, Groq API | `Live on Vercel` |
-| **Sky & Queen (`sky-assistant`)** | Self-hosted WhatsApp AI assistants with smart message batching, web/weather lookup, and group controls. | Node.js, Baileys, SQLite, PM2, Oracle Cloud VPS | `24/7 Production` |
-| **WasteWise AR & BatreAman AR** | Android educational AR apps featuring plane detection, interactive 3D sorting, and thermal simulation. | Unity, AR Foundation (ARCore), Flutter, Dart | `Completed` |
-| **Deadline Radar** | Mobile task prioritization app with automated deadline urgency scoring and local state archiving. | Flutter, Dart | `Completed` |
-| **Hardware Diagnostic System** | Rule-based troubleshooting engine implementing Forward Chaining and Certainty Factor algorithms. | Python, Streamlit | `Completed` |
+| **[TradeLens](https://tradelens-one.vercel.app)** | Trading journal with a risk calculator, pre-trade checklist, statistics, and an AI discipline coach; private source. | Next.js 15, TypeScript, Tailwind CSS, SQLite/Turso, OpenAI SDK via WorldGate | LIVE |
+| **[Personal Finance WebApp](https://personal-finance-webapp-three.vercel.app)** · `personal-finance-webapp` | Personal finance manager for transactions, budgets, goals, reports, analytics, and AI spending insights; private source. | Next.js, React, TypeScript, Drizzle ORM, Turso (libSQL) | LIVE |
+| **[WasteWise AR](https://github.com/arimon17/WasteWiseAR)** · [APK v1.0.0](https://github.com/arimon17/WasteWiseAR/releases/tag/v1.0.0) | Android educational AR app for practicing household waste sorting with interactive 3D objects and real-time scoring. | Flutter, Dart, Unity 6, AR Foundation, ARCore | RELEASED |
+| **[SIMKOS](https://github.com/arimon17/-simkos-java-swing)** · `-simkos-java-swing` | Java Swing desktop app for boarding-house (kos) room, resident, rent payment, and payment-history management, with MySQL and an in-memory fallback. | Java 25, Swing, MySQL 8, JDBC | SOURCE |
+| **[ExpertDX](https://github.com/arimon17/sistempakar-ExpertDX)** · `sistempakar-ExpertDX` | Expert system for computer and laptop hardware diagnosis using Forward Chaining and Certainty Factor. | Python, Streamlit, JSON knowledge base | SOURCE |
+| **Sky Assistant** · `sky_assistant` (private source) | Single-owner personal WhatsApp AI assistant backed by DeepSeek API, with SQLite conversation history and long-term memory. | Node.js, Baileys, DeepSeek API, SQLite | PRIVATE |
+
+Status: **LIVE** = deployed site; **RELEASED** = versioned release; **SOURCE** = public source without a hosted demo; **PRIVATE** = source not publicly available.
 
 ---
 
 ### Agentic & Terminal-First Workflow
 
-Instead of relying purely on manual boilerplate coding, my daily development environment is built around terminal-native AI harnesses and local context servers:
-
-* **CLI / TUI Harnesses:** `DeepSeek Harness (dsh)` · `OpenCode` · `Goose CLI` · `Command Code`
-* **MCP Integrations:** `unity-mcp` · `eclipse-mcp-server` · `Office-Word-MCP-Server`
-* **Context Architecture:** Maintaining structured `docs/brain/` Markdown vaults inside repositories for persistent PRDs, architectural decisions, and token-efficient agent execution.
+I work mainly from terminal-native, AI-assisted tooling. **DeepSeek Harness (`dsh`)** is my main execution environment, alongside **OpenCode** for editing and MCP integrations for editor, Unity, and document tasks. I keep project briefs and architecture notes as Markdown in the repository so decisions stay reviewable.
 
 ---
 
