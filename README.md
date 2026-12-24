@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://yosua-arimon-portfolio.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=70&lines=Yosua+Arimon+%2F%2F+arimon17;Full-Stack%2C+AR+%26+AI+Systems+Builder" alt="Yosua Arimon // arimon17 — Full-Stack, AR &amp; AI Systems Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&background=0D1117&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=70&lines=Yosua+Arimon+%2F%2F+arimon17;Full-Stack%2C+AR+%26+AI+Systems+Builder" alt="Yosua Arimon — Full-Stack, AR &amp; AI Systems Builder" />
 </a>
 
 <br />
