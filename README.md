@@ -6,7 +6,7 @@
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-yosua--arimon--portfolio.vercel.app-2563EB?style=flat&logo=vercel&logoColor=white&labelColor=0D1117)](https://yosua-arimon-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-www.yosuaarimon.my.id-2563EB?style=flat&labelColor=0D1117)](https://www.yosuaarimon.my.id)
 [![GitHub](https://img.shields.io/badge/GitHub-arimon17-2563EB?style=flat&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/arimon17)
 [![Email](https://img.shields.io/badge/Email-Contact-2563EB?style=flat&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:yosuaarimonlende170506@gmail.com)
 
@@ -62,7 +62,7 @@ I work terminal-first and keep project context and architecture decisions in str
 > ### [Personal Finance](https://personal-finance-webapp-three.vercel.app)
 > ![Live](https://img.shields.io/badge/Live-3B82F6?style=flat)
 >
-> Personal finance manager for transactions, budgets, savings goals, reports, analytics, recurring transactions, and AI-powered insights.
+> Personal finance manager for transactions, budgets, savings goals, reports, analytics, recurring transactions, and rule-based financial insights.
 >
 > `Next.js` `React` `TypeScript` `Drizzle ORM` `Turso (libSQL)`
 
