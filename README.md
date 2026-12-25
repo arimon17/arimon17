@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://yosua-arimon-portfolio.vercel.app">
+<a href="https://www.yosuaarimon.my.id">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=3B82F6&background=00000000&center=true&vCenter=true&multiline=true&repeat=false&width=650&height=70&lines=Yosua+Arimon;Full-Stack%2C+AR+%26+AI+Systems+Builder" alt="Yosua Arimon — Full-Stack, AR &amp; AI Systems Builder" />
 </a>
 
